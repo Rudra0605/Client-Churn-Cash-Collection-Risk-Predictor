@@ -1,0 +1,24 @@
+feature,importance
+client_industry_BFSI,1.0193974214857124
+is_early_tenure,0.6819630381667344
+client_industry_Manufacturing,0.5986711429325774
+client_industry_IT & Software,0.5523136279972893
+client_industry_Retail & Logistics,0.4349769177815907
+region_East,0.40244160599462725
+avg_hours,0.3010859542940761
+client_industry_Unknown,0.29355429458218774
+margin_pct,0.24883080115774198
+region_North,0.22529283333266803
+region_West,0.2106651151930258
+rolling_3m_margin_pct,0.195654036646356
+overdue_ratio_3m,0.1872232890056829
+gross_revenue_inr,0.182551844136986
+tenure_months,0.1811542743556074
+revenue_mom_pct,0.154096098717299
+client_industry_Healthcare,0.13337701589122083
+is_q4,0.131825578951003
+overdue_cnt,0.13048861848356563
+region_South,0.10969594711540145
+role_diversity,0.1000274910726676
+rolling_3m_revenue_inr,0.059405464794152193
+invoices_cnt,0.055508050834905266
